@@ -1,0 +1,17 @@
+{
+  "name": "winter-tomorrows-air",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Take a brass submersible through three glowing reefs. Borrow tomorrow’s air to reach richer sunstones, then decide how to repay the loan.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/tomorrows-air/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/tomorrows-air/current.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py tomorrows-air"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

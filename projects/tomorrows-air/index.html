@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#033746">
+<title>Tomorrow’s Air</title>
+<link rel="stylesheet" href="air.css">
+<script defer src="current.js"></script>
+<script defer src="ocean.js"></script>
+<script defer src="dive.js"></script>
+</head><body>
+<main data-mode="load">
+  <canvas id="ocean" role="img" aria-label="A small brass submersible follows three branching paths through a glowing reef."></canvas>
+  <header>
+    <h1>Tomorrow’s Air<span aria-hidden="true">✦</span></h1>
+    <section id="supplies" aria-label="Supplies">
+      <span id="pips" aria-hidden="true"></span>
+      <span id="air">Air 6</span>
+      <span id="gem" aria-hidden="true"></span>
+      <span id="stones" aria-label="Sunstones collected">0 / 25</span>
+    </section>
+  </header>
+  <section id="map" aria-label="Routes"></section>
+  <div id="info"><p id="day"></p><h2 id="place"></h2></div>
+  <div id="offer">
+    <button id="loan" class="amber" disabled>Launching…</button>
+    <p id="forecast"></p>
+  </div>
+  <div id="tools">
+    <button id="undo" disabled aria-label="Undo last choice" title="Undo">
+      <svg viewBox="0 0 24 24"><path d="M4 9h10a6 6 0 0 1 0 12h-2M9 4 4 9l5 5"/></svg>
+    </button>
+    <button id="sound" aria-pressed="true" aria-label="Sound effects">
+      <svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3z" fill="currentColor"/>
+      <path class="yes" d="M16 9q3 3 0 6M19 6q5 6 0 12"/><path class="no" d="m16 9 6 6m0-6-6 6"/></svg>
+    </button>
+    <button id="help" aria-label="How to play">?</button>
+  </div>
+  <div id="feedback" role="status"></div>
+  <p class="sr" id="spoken" aria-live="polite"></p>
+  <dialog id="instructions" aria-labelledby="mission">
+    <h2 id="mission">Light the beacon</h2>
+    <p>Bring home 25 sunstones in three dives. Each route shows the air it costs and the stones it gives. Choose one glowing cluster at each fork.</p>
+    <p>Borrow 3 air once per dive, except on the last. Repay with 3 sunstones at the bell, or start tomorrow with 3 less air.</p>
+    <p>One air stays in reserve for each remaining fork. Press 1 or 2 to steer, B to borrow and Z to undo before you leave a dive.</p>
+    <button class="amber" id="close">Back to sea</button>
+    <button id="reset" class="flat">Restart expedition</button>
+  </dialog>
+  <dialog id="report" aria-labelledby="head">
+    <p id="eyebrow"></p>
+    <h2 id="head"></h2>
+    <p id="summary"></p>
+    <button id="continue" class="amber"></button>
+    <button id="trade" class="flat"></button>
+    <button id="rethink" class="flat">Undo last fork</button>
+  </dialog>
+</main>
+</body></html>
